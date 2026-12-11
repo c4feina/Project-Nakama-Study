@@ -11,4 +11,4 @@ La idea nace de algo bastante simple: estudiar suele hacerse pesado cuando solo 
 
 Más adelante nos gustaría agregar salas de estudio, desafíos y sincronización. También evaluar herramientas de IA como apoyo, no como reemplazo del estudio.
 
-El stack todavía está por definirse. Este repositorio es el planteo inicial, no una app funcional.
+El stack todavía está por definirse. Este repositorio es el planteo inicial
